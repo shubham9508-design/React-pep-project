@@ -1,0 +1,24 @@
+# Root gitignore for Blog App
+
+# Dependencies
+**/node_modules
+
+# Build outputs
+client/dist
+client/dist-ssr
+
+# Environment
+.env
+server/.env
+client/.env
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
